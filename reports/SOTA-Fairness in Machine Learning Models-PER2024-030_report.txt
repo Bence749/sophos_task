@@ -1,0 +1,504 @@
+{
+    "analysis_subject": {
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "sha1": "274efbaf4125808f1a8bf652dfd708c2f7ffa911",
+        "sha256": "e63a905acbfbb29c9b591c84582df29e97a7928a05062ea96577da78d689e8b6"
+    },
+    "analysis_summary": [
+        {
+            "description": "Document contains links to external domains",
+            "name": "edr_contains_domain_links",
+            "severity": 1
+        },
+        {
+            "description": "Document saved in the '2007 Office Open XML' format",
+            "name": "edr_document_file_format_zip",
+            "severity": 1
+        },
+        {
+            "description": "Document has missing metadata fields",
+            "name": "edr_missing_meta_data_content",
+            "severity": 1
+        }
+    ],
+    "analysis_type": "static",
+    "archive_analysis": {},
+    "container_analysis": {},
+    "detection": {
+        "permalink": "",
+        "positives": 0,
+        "sophos": "",
+        "sophos_ml": "",
+        "total": 0
+    },
+    "document_analysis": {
+        "meta_data": {
+            "author": "Guilhem Molines",
+            "company": "IBM",
+            "creating_application": "Microsoft Office Word",
+            "last_saved_by": "Beregi Bence Zsolt",
+            "revision_number": "2",
+            "template": "Normal.dotm"
+        }
+    },
+    "feature_analysis": {
+        "ioc_details": {
+            "edr_contains_domain_links": [
+                {
+                    "ioc": [
+                        "aif360.res.ibm.com",
+                        "arxiv.org",
+                        "colab.research.google.com",
+                        "developers.google.com",
+                        "doi.org",
+                        "fairlearn.org",
+                        "pair-code.github.io",
+                        "prevuehr.com",
+                        "rbcborealis.com",
+                        "themis-ml.readthedocs.io",
+                        "truera.com",
+                        "www.aporia.com",
+                        "www.automl.org",
+                        "www.gov.uk",
+                        "www.oreilly.com"
+                    ],
+                    "type": "uri"
+                }
+            ],
+            "edr_missing_meta_data_content": [
+                {
+                    "ioc": [
+                        "codepage",
+                        "create_time",
+                        "last_saved_time",
+                        "total_edit_time",
+                        "version",
+                        "num_pages",
+                        "num_words",
+                        "num_chars"
+                    ],
+                    "type": "str"
+                }
+            ]
+        }
+    },
+    "linked_with_dynamic_analysis": false,
+    "ml_aggregate_results": {
+        "overall_score": 8
+    },
+    "ml_file": {
+        "analyses": {
+            "black_box": {
+                "benign": {
+                    "raw": 0.0019382834434509277,
+                    "score": 8
+                },
+                "model_name": "dsml_model_office",
+                "model_version": "20250101"
+            },
+            "feature_intersections": [
+                {
+                    "benign": 9984880,
+                    "benign_fraction": 0.998488004512493,
+                    "category": "severity=2",
+                    "description": "Feature NOT Observed: Spreadsheet contains Excel Formula macros",
+                    "indicator": "Feature NOT Observed: Spreadsheet contains Excel Formula macros --> severity=2",
+                    "malware": 5992907,
+                    "malware_fraction": 0.5992907885162796,
+                    "probability": 0.37507744572091567,
+                    "scale_factor": 10000000
+                },
+                {
+                    "benign": 9943342,
+                    "benign_fraction": 0.994334243857105,
+                    "category": "severity=1",
+                    "description": "Feature NOT Observed: VBA code creates ActiveX objects",
+                    "indicator": "Feature NOT Observed: VBA code creates ActiveX objects --> severity=1",
+                    "malware": 4094981,
+                    "malware_fraction": 0.4094981909552882,
+                    "probability": 0.2917001921315582,
+                    "scale_factor": 10000000
+                },
+                {
+                    "benign": 9698778,
+                    "benign_fraction": 0.9698778900818652,
+                    "category": "severity=1",
+                    "description": "Feature NOT Observed: Document contains VBA code",
+                    "indicator": "Feature NOT Observed: Document contains VBA code --> severity=1",
+                    "malware": 3306040,
+                    "malware_fraction": 0.3306040224071052,
+                    "probability": 0.25421654790597414,
+                    "scale_factor": 10000000
+                },
+                {
+                    "benign": 114759,
+                    "benign_fraction": 0.011475921021641758,
+                    "category": "severity=1",
+                    "description": "Feature NOT Observed: Document appears to be a phishing test",
+                    "indicator": "Feature NOT Observed: Document appears to be a phishing test --> severity=1",
+                    "malware": 7368,
+                    "malware_fraction": 0.0007368430996499367,
+                    "probability": 0.060333851725288525,
+                    "scale_factor": 10000000
+                },
+                {
+                    "benign": 101989,
+                    "benign_fraction": 0.010198970845405452,
+                    "category": "severity=2",
+                    "description": "Feature NOT Observed: Document contains links to suspicious domains",
+                    "indicator": "Feature NOT Observed: Document contains links to suspicious domains --> severity=2",
+                    "malware": 6223,
+                    "malware_fraction": 0.0006223017844799958,
+                    "probability": 0.05750726423446403,
+                    "scale_factor": 10000000
+                },
+                {
+                    "benign": 101748,
+                    "benign_fraction": 0.010174856526904785,
+                    "category": "severity=1",
+                    "description": "Feature NOT Observed: Document file size is large",
+                    "indicator": "Feature NOT Observed: Document file size is large --> severity=1",
+                    "malware": 6199,
+                    "malware_fraction": 0.0006199401078785536,
+                    "probability": 0.05742953099097418,
+                    "scale_factor": 10000000
+                }
+            ],
+            "feature_maliciousness": {
+                "Document contains links to external domains --> severity=1": {
+                    "benign": 923314,
+                    "benign_fraction": 0.09233143734190281,
+                    "category": "severity=1",
+                    "description": "Document contains links to external domains",
+                    "indicator": "Document contains links to external domains --> severity=1",
+                    "malware": 164019,
+                    "malware_fraction": 0.01640198970704042,
+                    "probability": 0.15084588200882823,
+                    "scale_factor": 10000000
+                },
+                "Document has missing metadata fields --> severity=1": {
+                    "benign": 5134231,
+                    "benign_fraction": 0.5134231313912075,
+                    "category": "severity=1",
+                    "description": "Document has missing metadata fields",
+                    "indicator": "Document has missing metadata fields --> severity=1",
+                    "malware": 7603728,
+                    "malware_fraction": 0.7603728872338089,
+                    "probability": 0.5969345767421883,
+                    "scale_factor": 10000000
+                }
+            },
+            "genetic_analysis": {
+                "neighbor_info": {
+                    "112da94b075e53f7e58fd8f606db78e706595e1cca7ed583b239f4306b9cb5f3": {
+                        "filepath": "112da94b075e53f7e58fd8f606db78e706595e1cca7ed583b239f4306b9cb5f3",
+                        "is_malware": false,
+                        "match_percentage": 0.15625,
+                        "score": 24.5
+                    },
+                    "11a486372f5a3cfe4d0f3d647d820d5e8307fc159b35fccd204f5b06572f2384": {
+                        "filepath": "11a486372f5a3cfe4d0f3d647d820d5e8307fc159b35fccd204f5b06572f2384",
+                        "is_malware": false,
+                        "match_percentage": 0.125,
+                        "score": 19.6
+                    },
+                    "124ad9f88cd8f65db30fd0ad7922e6267ed62417d5affd3839a257cb488ef854": {
+                        "filepath": "124ad9f88cd8f65db30fd0ad7922e6267ed62417d5affd3839a257cb488ef854",
+                        "is_malware": false,
+                        "match_percentage": 0.125,
+                        "score": 19.6
+                    },
+                    "1d4e38ab376fc1cd47c2ba718d21ec159d23c1781cbb1826f59204b1eb2cb766": {
+                        "filepath": "1d4e38ab376fc1cd47c2ba718d21ec159d23c1781cbb1826f59204b1eb2cb766",
+                        "is_malware": false,
+                        "match_percentage": 0.125,
+                        "score": 19.6
+                    },
+                    "3af28e9e08a1d57003251abdedcd036344d16d1f0d7780c0950fba8082a70f71": {
+                        "filepath": "3af28e9e08a1d57003251abdedcd036344d16d1f0d7780c0950fba8082a70f71",
+                        "is_malware": false,
+                        "match_percentage": 0.15625,
+                        "score": 24.5
+                    },
+                    "55a3c45d8a177f4786891d993d57e65e919f4f1bad1d26cef9d43f2e380193d6": {
+                        "filepath": "55a3c45d8a177f4786891d993d57e65e919f4f1bad1d26cef9d43f2e380193d6",
+                        "is_malware": true,
+                        "match_percentage": 0.09375,
+                        "score": 14.700000000000001
+                    }
+                },
+                "neighbor_matrix": {
+                    "112da94b075e53f7e58fd8f606db78e706595e1cca7ed583b239f4306b9cb5f3": {
+                        "0_14280": true,
+                        "10_15790": false,
+                        "11_17444": false,
+                        "12_15357": false,
+                        "13_21000": false,
+                        "14_18863": false,
+                        "15_16264": false,
+                        "16_18419": false,
+                        "17_14911": false,
+                        "18_16908": false,
+                        "19_9184": false,
+                        "1_18473": false,
+                        "20_15355": false,
+                        "21_17856": false,
+                        "22_20271": false,
+                        "23_16493": false,
+                        "24_20465": true,
+                        "25_17373": false,
+                        "26_17675": false,
+                        "27_18208": false,
+                        "28_12566": true,
+                        "29_11132": false,
+                        "2_8817": true,
+                        "30_12200": false,
+                        "31_18155": false,
+                        "3_15326": false,
+                        "4_15545": false,
+                        "5_13971": false,
+                        "6_16016": false,
+                        "7_12885": false,
+                        "8_17273": false,
+                        "9_14463": true
+                    },
+                    "11a486372f5a3cfe4d0f3d647d820d5e8307fc159b35fccd204f5b06572f2384": {
+                        "0_14280": false,
+                        "10_15790": false,
+                        "11_17444": false,
+                        "12_15357": false,
+                        "13_21000": false,
+                        "14_18863": false,
+                        "15_16264": false,
+                        "16_18419": true,
+                        "17_14911": false,
+                        "18_16908": false,
+                        "19_9184": false,
+                        "1_18473": true,
+                        "20_15355": false,
+                        "21_17856": true,
+                        "22_20271": false,
+                        "23_16493": true,
+                        "24_20465": false,
+                        "25_17373": false,
+                        "26_17675": false,
+                        "27_18208": false,
+                        "28_12566": false,
+                        "29_11132": false,
+                        "2_8817": false,
+                        "30_12200": false,
+                        "31_18155": false,
+                        "3_15326": false,
+                        "4_15545": false,
+                        "5_13971": false,
+                        "6_16016": false,
+                        "7_12885": false,
+                        "8_17273": false,
+                        "9_14463": false
+                    },
+                    "124ad9f88cd8f65db30fd0ad7922e6267ed62417d5affd3839a257cb488ef854": {
+                        "0_14280": false,
+                        "10_15790": false,
+                        "11_17444": false,
+                        "12_15357": false,
+                        "13_21000": false,
+                        "14_18863": true,
+                        "15_16264": false,
+                        "16_18419": false,
+                        "17_14911": false,
+                        "18_16908": false,
+                        "19_9184": false,
+                        "1_18473": false,
+                        "20_15355": false,
+                        "21_17856": false,
+                        "22_20271": true,
+                        "23_16493": false,
+                        "24_20465": false,
+                        "25_17373": false,
+                        "26_17675": false,
+                        "27_18208": false,
+                        "28_12566": false,
+                        "29_11132": false,
+                        "2_8817": false,
+                        "30_12200": false,
+                        "31_18155": true,
+                        "3_15326": false,
+                        "4_15545": true,
+                        "5_13971": false,
+                        "6_16016": false,
+                        "7_12885": false,
+                        "8_17273": false,
+                        "9_14463": false
+                    },
+                    "1d4e38ab376fc1cd47c2ba718d21ec159d23c1781cbb1826f59204b1eb2cb766": {
+                        "0_14280": true,
+                        "10_15790": false,
+                        "11_17444": false,
+                        "12_15357": false,
+                        "13_21000": false,
+                        "14_18863": false,
+                        "15_16264": false,
+                        "16_18419": false,
+                        "17_14911": false,
+                        "18_16908": false,
+                        "19_9184": false,
+                        "1_18473": false,
+                        "20_15355": false,
+                        "21_17856": false,
+                        "22_20271": false,
+                        "23_16493": false,
+                        "24_20465": true,
+                        "25_17373": false,
+                        "26_17675": false,
+                        "27_18208": false,
+                        "28_12566": true,
+                        "29_11132": false,
+                        "2_8817": false,
+                        "30_12200": false,
+                        "31_18155": false,
+                        "3_15326": false,
+                        "4_15545": false,
+                        "5_13971": false,
+                        "6_16016": false,
+                        "7_12885": false,
+                        "8_17273": false,
+                        "9_14463": true
+                    },
+                    "3af28e9e08a1d57003251abdedcd036344d16d1f0d7780c0950fba8082a70f71": {
+                        "0_14280": false,
+                        "10_15790": false,
+                        "11_17444": false,
+                        "12_15357": false,
+                        "13_21000": false,
+                        "14_18863": false,
+                        "15_16264": false,
+                        "16_18419": false,
+                        "17_14911": true,
+                        "18_16908": false,
+                        "19_9184": false,
+                        "1_18473": false,
+                        "20_15355": false,
+                        "21_17856": true,
+                        "22_20271": false,
+                        "23_16493": false,
+                        "24_20465": false,
+                        "25_17373": false,
+                        "26_17675": false,
+                        "27_18208": false,
+                        "28_12566": false,
+                        "29_11132": false,
+                        "2_8817": false,
+                        "30_12200": false,
+                        "31_18155": true,
+                        "3_15326": true,
+                        "4_15545": false,
+                        "5_13971": false,
+                        "6_16016": true,
+                        "7_12885": false,
+                        "8_17273": false,
+                        "9_14463": false
+                    },
+                    "55a3c45d8a177f4786891d993d57e65e919f4f1bad1d26cef9d43f2e380193d6": {
+                        "0_14280": false,
+                        "10_15790": false,
+                        "11_17444": false,
+                        "12_15357": false,
+                        "13_21000": false,
+                        "14_18863": false,
+                        "15_16264": false,
+                        "16_18419": false,
+                        "17_14911": false,
+                        "18_16908": false,
+                        "19_9184": false,
+                        "1_18473": false,
+                        "20_15355": false,
+                        "21_17856": false,
+                        "22_20271": false,
+                        "23_16493": false,
+                        "24_20465": true,
+                        "25_17373": false,
+                        "26_17675": false,
+                        "27_18208": false,
+                        "28_12566": true,
+                        "29_11132": false,
+                        "2_8817": true,
+                        "30_12200": false,
+                        "31_18155": false,
+                        "3_15326": false,
+                        "4_15545": false,
+                        "5_13971": false,
+                        "6_16016": false,
+                        "7_12885": false,
+                        "8_17273": false,
+                        "9_14463": false
+                    }
+                }
+            }
+        },
+        "analyzed_counts": {
+            "black_box": {
+                "benign": 32699842,
+                "malware": 2440554
+            },
+            "feature_intersections": {
+                "benign": 3606908,
+                "malware": 847763
+            },
+            "feature_maliciousness": {
+                "benign": 3606908,
+                "malware": 847763
+            },
+            "genetic_analysis": {
+                "benign": 7427092,
+                "malware": 2290827
+            }
+        },
+        "overall_score": 8,
+        "overall_scores": {
+            "black_box": 8,
+            "feature_intersections": 4,
+            "feature_maliciousness": 4,
+            "genetic_analysis": 11
+        }
+    },
+    "ml_filepath": {
+        "analyses": {
+            "neighbor_maliciousness": {
+                "most_similar": [],
+                "most_similar_benign": [],
+                "most_similar_malware": []
+            }
+        },
+        "analyzed_counts": {
+            "neighbor_maliciousness": {
+                "benign": -1,
+                "malware": -1
+            }
+        },
+        "overall_score": -1,
+        "overall_scores": {
+            "neighbor_maliciousness": -1
+        }
+    },
+    "ml_inputs": {
+        "filepath": null
+    },
+    "object_type": "file",
+    "reputation": {
+        "first_seen": "",
+        "last_seen": "",
+        "prevalence": "",
+        "score": 30,
+        "score_string": "Unknown reputation"
+    },
+    "schema_version": "1.2.4398047052352",
+    "score": 50,
+    "submission": "2026-04-13T15:57:18Z",
+    "target": {
+        "file_name": "SOTA-Fairness in Machine Learning Models-PER2024-030.docx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "object_id": "e63a905acbfbb29c9b591c84582df29e97a7928a05062ea96577da78d689e8b6",
+        "sha1": "274efbaf4125808f1a8bf652dfd708c2f7ffa911",
+        "sha256": "e63a905acbfbb29c9b591c84582df29e97a7928a05062ea96577da78d689e8b6"
+    }
+}

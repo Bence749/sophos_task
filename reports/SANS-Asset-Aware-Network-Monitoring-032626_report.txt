@@ -1,0 +1,451 @@
+{
+    "analysis_subject": {
+        "mime_type": "application/pdf",
+        "sha1": "d4c8033b055df1336da63343f829bd93f2255838",
+        "sha256": "f464785578538d22f628f561bfd3a74a6becdcead6ecd678a9a0ad253ecf997d"
+    },
+    "analysis_summary": [
+        {
+            "description": "Document Cross-Reference Table defines Indirect Objects which are missing",
+            "name": "edr_xref_defines_objects_missing_from_file",
+            "severity": 2
+        },
+        {
+            "description": "Document contains a standard Cross-Reference Table implementation",
+            "name": "edr_contains_standard_xref_table",
+            "severity": 1
+        },
+        {
+            "description": "Document file size is large",
+            "name": "edr_info_file_size_large",
+            "severity": 1
+        },
+        {
+            "description": "Document has a large number of pages",
+            "name": "edr_info_page_count_large",
+            "severity": 1
+        }
+    ],
+    "analysis_type": "static",
+    "archive_analysis": {},
+    "container_analysis": {},
+    "detection": {
+        "permalink": "",
+        "positives": 0,
+        "sophos": "",
+        "sophos_ml": "",
+        "total": 0
+    },
+    "document_analysis": {
+        "meta_data": {
+            "bytes": 1256940,
+            "content_type": "PDF",
+            "create_time": "2026-03-25T16:03:10Z",
+            "last_saved_time": "2026-03-25T16:03:10Z",
+            "num_pages": 27,
+            "version": 1.4
+        }
+    },
+    "feature_analysis": {
+        "ioc_details": {
+            "edr_info_file_size_large": [
+                {
+                    "ioc": 1256940,
+                    "type": "int"
+                }
+            ],
+            "edr_info_page_count_large": [
+                {
+                    "ioc": 27,
+                    "type": "int"
+                }
+            ]
+        }
+    },
+    "linked_with_dynamic_analysis": false,
+    "ml_aggregate_results": {
+        "overall_score": 4
+    },
+    "ml_file": {
+        "analyses": {
+            "black_box": {
+                "benign": {
+                    "raw": 0.00010883808135986328,
+                    "score": 4
+                },
+                "model_name": "dsml_model_pdf",
+                "model_version": "20250501"
+            },
+            "feature_intersections": [
+                {
+                    "benign": 2879370,
+                    "benign_fraction": 0.2879370736113756,
+                    "category": "severity=1",
+                    "description": "Feature Observed: Document file size is large",
+                    "indicator": "Feature Observed: Document file size is large --> severity=1",
+                    "malware": 2907,
+                    "malware_fraction": 0.00029078619563657846,
+                    "probability": 0.0010088760879370898,
+                    "scale_factor": 10000000
+                },
+                {
+                    "benign": 2869820,
+                    "benign_fraction": 0.28698205311323194,
+                    "category": "severity=2",
+                    "description": "Feature NOT Observed: Document contains javascript",
+                    "indicator": "Feature NOT Observed: Document contains javascript --> severity=2",
+                    "malware": 2382,
+                    "malware_fraction": 0.0002382458792247625,
+                    "probability": 0.0008294883058770842,
+                    "scale_factor": 10000000
+                },
+                {
+                    "benign": 2143387,
+                    "benign_fraction": 0.21433873131200154,
+                    "category": "severity=1",
+                    "description": "Feature NOT Observed: Document has a small number of pages",
+                    "indicator": "Feature NOT Observed: Document has a small number of pages --> severity=1",
+                    "malware": 340,
+                    "malware_fraction": 3.408020524009863e-05,
+                    "probability": 0.0001589763412575182,
+                    "scale_factor": 10000000
+                }
+            ],
+            "feature_maliciousness": {
+                "Document file size is large --> severity=1": {
+                    "benign": 2874753,
+                    "benign_fraction": 0.28747532085567384,
+                    "category": "severity=1",
+                    "description": "Document file size is large",
+                    "indicator": "Document file size is large --> severity=1",
+                    "malware": 2848,
+                    "malware_fraction": 0.0002848555730210531,
+                    "probability": 0.0009899061661565198,
+                    "scale_factor": 10000000
+                },
+                "Document has a large number of pages --> severity=1": {
+                    "benign": 5193031,
+                    "benign_fraction": 0.5193031459969228,
+                    "category": "severity=1",
+                    "description": "Document has a large number of pages",
+                    "indicator": "Document has a large number of pages --> severity=1",
+                    "malware": 4409297,
+                    "malware_fraction": 0.440929771113973,
+                    "probability": 0.45919043521297104,
+                    "scale_factor": 10000000
+                }
+            },
+            "genetic_analysis": {
+                "neighbor_info": {
+                    "0e1eb7b4e89c4f80cd0d91794571a0d48273465149e15e4eb022cc5662e3830b": {
+                        "filepath": "0e1eb7b4e89c4f80cd0d91794571a0d48273465149e15e4eb022cc5662e3830b",
+                        "is_malware": false,
+                        "match_percentage": 0.8125,
+                        "score": 127.4
+                    },
+                    "1ec682ef1017ef6303cc59a8facc74cb7a1be13e0dfc77e5d98f3e637a2ca978": {
+                        "filepath": "1ec682ef1017ef6303cc59a8facc74cb7a1be13e0dfc77e5d98f3e637a2ca978",
+                        "is_malware": false,
+                        "match_percentage": 0.84375,
+                        "score": 132.3
+                    },
+                    "4150b11e708b94e53c06a9a7de9f68c0c514fc6b6d4b4e17daa83c7c92072a03": {
+                        "filepath": "4150b11e708b94e53c06a9a7de9f68c0c514fc6b6d4b4e17daa83c7c92072a03",
+                        "is_malware": false,
+                        "match_percentage": 0.8125,
+                        "score": 127.4
+                    },
+                    "425152402af2bd1cbcc680485ec9aa4a6d35266a3ea2f588ebb218de061030e4": {
+                        "filepath": "425152402af2bd1cbcc680485ec9aa4a6d35266a3ea2f588ebb218de061030e4",
+                        "is_malware": false,
+                        "match_percentage": 0.8125,
+                        "score": 127.4
+                    },
+                    "71fb66ca54aa9caee0b95d913d669e8434eb5d156f5d78163dde9034a597819c": {
+                        "filepath": "71fb66ca54aa9caee0b95d913d669e8434eb5d156f5d78163dde9034a597819c",
+                        "is_malware": false,
+                        "match_percentage": 0.8125,
+                        "score": 127.4
+                    },
+                    "ce2564689f4bf50a500d3a1890860f448ff0db91b586f022a2f0a78d092402ae": {
+                        "filepath": "ce2564689f4bf50a500d3a1890860f448ff0db91b586f022a2f0a78d092402ae",
+                        "is_malware": false,
+                        "match_percentage": 0.8125,
+                        "score": 127.4
+                    }
+                },
+                "neighbor_matrix": {
+                    "0e1eb7b4e89c4f80cd0d91794571a0d48273465149e15e4eb022cc5662e3830b": {
+                        "0_2985": false,
+                        "10_5976": true,
+                        "11_4131": false,
+                        "12_5708": true,
+                        "13_2510": true,
+                        "14_1800": true,
+                        "15_2681": true,
+                        "16_1041": true,
+                        "17_6214": true,
+                        "18_1972": false,
+                        "19_2551": true,
+                        "1_2776": true,
+                        "20_852": true,
+                        "21_6033": true,
+                        "22_2627": true,
+                        "23_3021": false,
+                        "24_2708": true,
+                        "25_2633": true,
+                        "26_2562": true,
+                        "27_4306": true,
+                        "28_2650": true,
+                        "29_2650": true,
+                        "2_936": false,
+                        "30_2295": true,
+                        "31_2585": true,
+                        "3_2689": true,
+                        "4_4151": true,
+                        "5_2733": false,
+                        "6_7817": true,
+                        "7_2683": true,
+                        "8_2509": true,
+                        "9_2636": true
+                    },
+                    "1ec682ef1017ef6303cc59a8facc74cb7a1be13e0dfc77e5d98f3e637a2ca978": {
+                        "0_2985": true,
+                        "10_5976": false,
+                        "11_4131": true,
+                        "12_5708": true,
+                        "13_2510": true,
+                        "14_1800": true,
+                        "15_2681": true,
+                        "16_1041": true,
+                        "17_6214": true,
+                        "18_1972": true,
+                        "19_2551": true,
+                        "1_2776": true,
+                        "20_852": true,
+                        "21_6033": true,
+                        "22_2627": true,
+                        "23_3021": true,
+                        "24_2708": true,
+                        "25_2633": true,
+                        "26_2562": true,
+                        "27_4306": true,
+                        "28_2650": true,
+                        "29_2650": false,
+                        "2_936": true,
+                        "30_2295": true,
+                        "31_2585": true,
+                        "3_2689": false,
+                        "4_4151": true,
+                        "5_2733": false,
+                        "6_7817": false,
+                        "7_2683": true,
+                        "8_2509": true,
+                        "9_2636": true
+                    },
+                    "4150b11e708b94e53c06a9a7de9f68c0c514fc6b6d4b4e17daa83c7c92072a03": {
+                        "0_2985": false,
+                        "10_5976": true,
+                        "11_4131": true,
+                        "12_5708": true,
+                        "13_2510": false,
+                        "14_1800": true,
+                        "15_2681": true,
+                        "16_1041": true,
+                        "17_6214": true,
+                        "18_1972": false,
+                        "19_2551": true,
+                        "1_2776": true,
+                        "20_852": true,
+                        "21_6033": true,
+                        "22_2627": true,
+                        "23_3021": false,
+                        "24_2708": true,
+                        "25_2633": true,
+                        "26_2562": true,
+                        "27_4306": true,
+                        "28_2650": true,
+                        "29_2650": true,
+                        "2_936": false,
+                        "30_2295": true,
+                        "31_2585": true,
+                        "3_2689": true,
+                        "4_4151": true,
+                        "5_2733": false,
+                        "6_7817": true,
+                        "7_2683": true,
+                        "8_2509": true,
+                        "9_2636": true
+                    },
+                    "425152402af2bd1cbcc680485ec9aa4a6d35266a3ea2f588ebb218de061030e4": {
+                        "0_2985": false,
+                        "10_5976": true,
+                        "11_4131": true,
+                        "12_5708": true,
+                        "13_2510": true,
+                        "14_1800": true,
+                        "15_2681": true,
+                        "16_1041": true,
+                        "17_6214": true,
+                        "18_1972": false,
+                        "19_2551": true,
+                        "1_2776": true,
+                        "20_852": true,
+                        "21_6033": true,
+                        "22_2627": true,
+                        "23_3021": false,
+                        "24_2708": true,
+                        "25_2633": true,
+                        "26_2562": true,
+                        "27_4306": true,
+                        "28_2650": true,
+                        "29_2650": true,
+                        "2_936": false,
+                        "30_2295": true,
+                        "31_2585": true,
+                        "3_2689": true,
+                        "4_4151": true,
+                        "5_2733": false,
+                        "6_7817": true,
+                        "7_2683": false,
+                        "8_2509": true,
+                        "9_2636": true
+                    },
+                    "71fb66ca54aa9caee0b95d913d669e8434eb5d156f5d78163dde9034a597819c": {
+                        "0_2985": false,
+                        "10_5976": true,
+                        "11_4131": true,
+                        "12_5708": true,
+                        "13_2510": true,
+                        "14_1800": true,
+                        "15_2681": true,
+                        "16_1041": true,
+                        "17_6214": true,
+                        "18_1972": false,
+                        "19_2551": true,
+                        "1_2776": true,
+                        "20_852": true,
+                        "21_6033": true,
+                        "22_2627": true,
+                        "23_3021": false,
+                        "24_2708": true,
+                        "25_2633": true,
+                        "26_2562": true,
+                        "27_4306": true,
+                        "28_2650": true,
+                        "29_2650": true,
+                        "2_936": false,
+                        "30_2295": true,
+                        "31_2585": true,
+                        "3_2689": true,
+                        "4_4151": true,
+                        "5_2733": false,
+                        "6_7817": false,
+                        "7_2683": true,
+                        "8_2509": true,
+                        "9_2636": true
+                    },
+                    "ce2564689f4bf50a500d3a1890860f448ff0db91b586f022a2f0a78d092402ae": {
+                        "0_2985": false,
+                        "10_5976": true,
+                        "11_4131": true,
+                        "12_5708": true,
+                        "13_2510": true,
+                        "14_1800": true,
+                        "15_2681": true,
+                        "16_1041": true,
+                        "17_6214": true,
+                        "18_1972": false,
+                        "19_2551": true,
+                        "1_2776": true,
+                        "20_852": true,
+                        "21_6033": true,
+                        "22_2627": true,
+                        "23_3021": false,
+                        "24_2708": true,
+                        "25_2633": true,
+                        "26_2562": true,
+                        "27_4306": true,
+                        "28_2650": true,
+                        "29_2650": true,
+                        "2_936": false,
+                        "30_2295": true,
+                        "31_2585": true,
+                        "3_2689": true,
+                        "4_4151": true,
+                        "5_2733": false,
+                        "6_7817": false,
+                        "7_2683": true,
+                        "8_2509": true,
+                        "9_2636": true
+                    }
+                }
+            }
+        },
+        "analyzed_counts": {
+            "black_box": {
+                "benign": 24567004,
+                "malware": 19863130
+            },
+            "feature_intersections": {
+                "benign": 2798922,
+                "malware": 6340055
+            },
+            "feature_maliciousness": {
+                "benign": 2798922,
+                "malware": 6340055
+            },
+            "genetic_analysis": {
+                "benign": 3908143,
+                "malware": 3992241
+            }
+        },
+        "overall_score": 4,
+        "overall_scores": {
+            "black_box": 4,
+            "feature_intersections": 3,
+            "feature_maliciousness": 3,
+            "genetic_analysis": 5
+        }
+    },
+    "ml_filepath": {
+        "analyses": {
+            "neighbor_maliciousness": {
+                "most_similar": [],
+                "most_similar_benign": [],
+                "most_similar_malware": []
+            }
+        },
+        "analyzed_counts": {
+            "neighbor_maliciousness": {
+                "benign": -1,
+                "malware": -1
+            }
+        },
+        "overall_score": -1,
+        "overall_scores": {
+            "neighbor_maliciousness": -1
+        }
+    },
+    "ml_inputs": {
+        "filepath": null
+    },
+    "object_type": "file",
+    "reputation": {
+        "first_seen": "",
+        "last_seen": "",
+        "prevalence": "",
+        "score": 30,
+        "score_string": "Unknown reputation"
+    },
+    "schema_version": "1.2.4398080082496",
+    "score": 60,
+    "submission": "2026-04-13T15:48:21Z",
+    "target": {
+        "file_name": "SANS-Asset-Aware-Network-Monitoring-032626.pdf",
+        "mime_type": "application/pdf",
+        "object_id": "f464785578538d22f628f561bfd3a74a6becdcead6ecd678a9a0ad253ecf997d",
+        "sha1": "d4c8033b055df1336da63343f829bd93f2255838",
+        "sha256": "f464785578538d22f628f561bfd3a74a6becdcead6ecd678a9a0ad253ecf997d"
+    }
+}
